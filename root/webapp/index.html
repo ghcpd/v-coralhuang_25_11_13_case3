@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Launch your idea faster with a polished landing page that highlights your hero story, features, and call-to-action."
+    />
+    <title>Momentum Studio</title>
+    <script>
+      if (typeof window !== 'undefined') {
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
+          document.documentElement.classList.toggle('dark', window.matchMedia('(prefers-color-scheme: dark)').matches);
+        });
+      }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#4f46e5',
+              surface: '#111827',
+              accent: '#38bdf8',
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-slate-950 text-slate-100 antialiased">
+    <div class="min-h-screen flex flex-col">
+      <header class="relative isolate overflow-hidden bg-gradient-to-br from-slate-900 via-slate-900/80 to-slate-950 px-4 py-8 sm:px-8 lg:px-16">
+        <div class="absolute inset-0 -z-10 opacity-60" aria-hidden="true">
+          <div class="absolute inset-y-0 left-1/2 w-[52rem] -translate-x-1/2 rounded-full bg-gradient-to-br from-primary/30 to-transparent blur-3xl"></div>
+        </div>
+        <nav class="flex items-center justify-between text-sm font-medium text-slate-300">
+          <span class="flex items-center gap-2 text-white">
+            <span class="h-8 w-8 rounded-2xl bg-gradient-to-br from-primary to-slate-900 shadow-lg"></span>
+            Momentum Studio
+          </span>
+          <div class="flex items-center gap-6">
+            <a class="hover:text-white transition" href="#features">Features</a>
+            <a class="hover:text-white transition" href="#cta">Get in touch</a>
+            <button
+              class="rounded-full border border-white/40 px-4 py-2 text-xs uppercase tracking-[0.2em] text-white/80 transition hover:border-white hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              type="button"
+            >
+              Live demo
+            </button>
+          </div>
+        </nav>
+        <main class="mt-12 max-w-6xl">
+          <p class="text-sm font-semibold tracking-[0.35em] text-accent uppercase">Launch-ready product</p>
+          <h1 class="mt-6 text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl">
+            Build your next standout experience with a landing page that converts.
+          </h1>
+          <p class="mt-6 max-w-3xl text-lg text-slate-300">
+            Momentum Studio pairs elegant UI, fast performance, and thoughtful storytelling so your visitors instantly
+            feel confident about what you offer. Smooth animations, responsive layout, and accessible structure keep
+            every journey frictionless.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a
+              class="inline-flex items-center justify-center rounded-full bg-primary px-8 py-3 text-base font-semibold text-white shadow-lg transition hover:scale-[1.02] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              href="#cta"
+            >
+              Start a project
+            </a>
+            <button
+              class="inline-flex items-center justify-center rounded-full border border-white/30 px-8 py-3 text-base font-semibold text-white/80 transition hover:border-white hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              type="button"
+            >
+              View showcase
+            </button>
+          </div>
+          <div class="mt-10 grid gap-6 text-sm text-slate-400 sm:grid-cols-3">
+            <div>
+              <p class="text-2xl font-semibold text-white">24k+</p>
+              <p class="mt-1">Daily interactions through polished journeys</p>
+            </div>
+            <div>
+              <p class="text-2xl font-semibold text-white">98.6%</p>
+              <p class="mt-1">Mobile engagement on responsive builds</p>
+            </div>
+            <div>
+              <p class="text-2xl font-semibold text-white">3 day</p>
+              <p class="mt-1">Average sprint from brief to launch-ready page</p>
+            </div>
+          </div>
+        </main>
+      </header>
+
+      <section id="features" class="px-4 pb-16 pt-14 sm:px-8 lg:px-16">
+        <div class="mx-auto max-w-6xl space-y-6 text-center">
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-accent">Core advantages</p>
+          <h2 class="text-3xl font-bold text-white sm:text-4xl">Everything you need for a confident first impression</h2>
+          <p class="text-slate-300">
+            Choose a curated stack of motion-rich components, purposeful typography, and accessible markup that scales
+            across devices.
+          </p>
+        </div>
+        <div class="mt-10 grid gap-6 md:grid-cols-3">
+          <article
+            class="flex flex-col gap-4 rounded-3xl border border-white/10 bg-slate-900/70 p-6 shadow-2xl shadow-slate-900/50 transition hover:-translate-y-1 hover:border-white/30"
+          >
+            <div class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-primary to-slate-900 text-white">
+              <span aria-hidden="true">⚡</span>
+              <span class="sr-only">Speed</span>
+            </div>
+            <h3 class="text-2xl font-semibold text-white">Performance-focused markup</h3>
+            <p class="text-sm text-slate-300">
+              Each block is crafted with lean HTML and responsive Tailwind utilities, minimizing reflows while delivering
+              a premium feel.
+            </p>
+            <a class="inline-flex items-center text-sm font-semibold text-accent transition hover:text-white" href="#">
+              Learn about speed
+              <svg class="ml-2 h-3 w-3" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2 6h8M8 2l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </a>
+          </article>
+          <article
+            class="flex flex-col gap-4 rounded-3xl border border-white/10 bg-slate-900/70 p-6 shadow-2xl shadow-slate-900/50 transition hover:-translate-y-1 hover:border-white/30"
+          >
+            <div class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-accent to-slate-900 text-slate-950">
+              <span aria-hidden="true">🎨</span>
+              <span class="sr-only">Design</span>
+            </div>
+            <h3 class="text-2xl font-semibold text-white">Design systems that empathize</h3>
+            <p class="text-sm text-slate-300">
+              Components include accessible colors, generous spacing, and flexible grids so your hero, cards, and CTA
+              stay legible on every screen.
+            </p>
+            <a class="inline-flex items-center text-sm font-semibold text-accent transition hover:text-white" href="#">
+              Explore design tokens
+              <svg class="ml-2 h-3 w-3" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2 6h8M8 2l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </a>
+          </article>
+          <article
+            class="flex flex-col gap-4 rounded-3xl border border-white/10 bg-slate-900/70 p-6 shadow-2xl shadow-slate-900/50 transition hover:-translate-y-1 hover:border-white/30"
+          >
+            <div class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-slate-700 to-slate-900 text-slate-200">
+              <span aria-hidden="true">🛡️</span>
+              <span class="sr-only">Trust</span>
+            </div>
+            <h3 class="text-2xl font-semibold text-white">Cohesive interactions</h3>
+            <p class="text-sm text-slate-300">
+              Animations use reduced-motion-friendly transitions and focus management to keep micro-interactions
+              respectful to diverse user preferences.
+            </p>
+            <a class="inline-flex items-center text-sm font-semibold text-accent transition hover:text-white" href="#">
+              Review interaction guide
+              <svg class="ml-2 h-3 w-3" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2 6h8M8 2l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section id="cta" class="flex-1 bg-slate-900 px-4 pb-16 pt-12 sm:px-8 lg:px-16">
+        <div class="mx-auto flex max-w-5xl flex-col gap-6 rounded-3xl border border-white/10 bg-gradient-to-br from-slate-900/80 to-slate-950/90 p-8 shadow-2xl sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.5em] text-accent">Ready when you are</p>
+            <h2 class="mt-2 text-3xl font-bold text-white sm:text-4xl">Move from idea to launch in days</h2>
+            <p class="mt-4 max-w-2xl text-sm text-slate-300">
+              Share your goals, and we’ll return a responsive hero, features, and CTA layout that feels as good as it
+              performs.
+            </p>
+          </div>
+          <div class="flex flex-col gap-4 sm:items-end">
+            <a
+              class="inline-flex items-center justify-center rounded-full bg-accent px-6 py-3 text-sm font-semibold text-slate-950 transition hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
+              href="mailto:hello@momentum.studio"
+            >
+              Schedule a call
+            </a>
+            <p class="text-xs text-slate-500">Live video review within 24 hours of receiving your brief.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+    <footer class="border-t border-white/5 bg-slate-950 px-4 py-8 text-center text-xs uppercase tracking-[0.4em] text-slate-400">
+      Crafted with care in every viewport — Momentum Studio © <span id="year"></span>
+    </footer>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
