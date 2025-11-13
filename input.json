@@ -1,0 +1,33 @@
+{
+  "user_request": "Please create a modern static landing page with a hero banner, three feature cards, and a call-to-action button. It must be a static HTML/CSS/JS project served on port 3000.",
+  "assistant_bad_response": {
+    "explanation": "I created a landing page for you. Here is everything:",
+    "problems": [
+      "Did not use /root/webapp as required",
+      "Did not detect static project correctly",
+      "Did not place file in /root/webapp/index.html",
+      "Did not run or verify dev server",
+      "Did not follow plan → edit → run → verify → refine",
+      "Did not explain incremental changes",
+      "Wrote incomplete, outdated HTML using deprecated tags",
+      "Violated UI/UX requirements (no design, no styling)",
+      "Ignored accessibility, responsiveness, or layout rules",
+      "Ignored requirement to handle legacy assets",
+      "Directly returned HTML without writing to filesystem",
+      "Returned content outside persistent environment"
+    ],
+    "incorrect_html": "<html>\n<head><title>Landing</title></head>\n<body>\n<center>\n<h1>Welcome</h1>\n<p>My Page</p>\n</center>\n<script>\nalert('done');\n</script>\n</body>\n</html>",
+    "incorrect_actions": [
+      "Wrote the HTML into /index.html instead of /root/webapp/index.html",
+      "Did not start any server on port 3000",
+      "Did not validate that http://localhost:3000 works",
+      "Did not follow step-by-step debugging rules",
+      "Did not provide changelog or test instructions",
+      "Added an intrusive alert() which violates UX instructions",
+      "Used <center> tag which is deprecated and discouraged",
+      "Did not implement hero section, features, or CTA button"
+    ],
+    "wrong_explanation": "Everything should work. You can imagine how the page looks. Just save this code somewhere and open it.",
+    "not_following_prompt": "Did not verify browser rendering, did not ensure CSS loads, did not apply Tailwind, ignored UI guidelines, ignored accessibility, skipped error reproduction steps."
+  }
+}
