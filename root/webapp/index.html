@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modern Landing — Product</title>
+  <meta name="description" content="A modern, responsive, accessible landing page with a hero, three features and a call-to-action.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">Product</div>
+      <nav class="nav" aria-label="Main Navigation">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact" class="cta small">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Build better products faster</h1>
+          <p class="lead">A modern landing page template with an elegant hero, feature cards, and an accessible call-to-action button.</p>
+          <p class="hero-actions">
+            <a class="cta" href="#contact">Start for free</a>
+            <a class="outline" href="#features">Learn more</a>
+          </p>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <img src="images/hero-graphic.svg" alt="Stylized product illustration">
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="container">
+        <h2 class="section-title">Features</h2>
+        <p class="section-lead">Powerful components to help you ship quickly.</p>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Fast Setup</h3>
+            <p>Get running with a minimal setup that scales with your needs.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Accessible</h3>
+            <p>Built using semantic HTML and accessible practices by default.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Responsive</h3>
+            <p>Optimized layout and interactions for all device sizes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="cta-section">
+      <div class="container">
+        <h3>Ready to try?</h3>
+        <p>Start your free trial, or speak to our sales team — no credit card required.</p>
+        <form class="cta-form" onsubmit="handleCTASubmit(event)">
+          <label for="email" class="sr-only">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <button type="submit" class="cta">Get started</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2025</span> Product — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
