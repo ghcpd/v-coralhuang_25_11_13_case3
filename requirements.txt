@@ -1,0 +1,14 @@
+# Requirements for Landing Page Project
+# Python 3.6+ is required (built-in modules only, no external dependencies)
+
+# This project uses only Python standard library:
+# - http.server (for serving static files)
+# - socketserver (for TCP server functionality)
+# - os, pathlib (for file operations)
+
+# Installation:
+# No external packages required! Just ensure Python 3.6+ is installed.
+
+# To run the server:
+# python3 server.py (Linux/macOS)
+# python server.py (Windows)
