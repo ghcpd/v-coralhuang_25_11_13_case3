@@ -2,100 +2,117 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Modern Landing Page</title>
-  <link rel="stylesheet" href="styles.css" />
-  <script defer src="scripts.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Modern, static landing page with hero, features, and CTA" />
+
+  <title>Modern Landing — Fast & Clear</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/styles.css" />
 </head>
-<body>
-  <main id="main" class="page-root">
-    <header class="site-header">
-      <div class="container">
-        <a href="#" class="brand">Brand<span class="dot">.</span></a>
-        <nav class="nav" aria-label="Main navigation">
-          <a href="#features" aria-current="page">Features</a>
-          <a href="#pricing">Pricing</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </div>
-    </header>
+<body class="bg-slate-50 text-slate-800 antialiased">
+  <header class="bg-white/60 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between">
+      <a href="#" class="inline-flex items-center gap-3 text-slate-900 no-underline">
+        <svg class="w-9 h-9" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="24" height="24" rx="8" fill="#06b6d4"/>
+          <path d="M8 12.5c1.5 2 3 3 4.5 3s3-1 4.5-3" stroke="#fff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        <span class="font-semibold text-lg">ClearLanding</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8">
+        <a class="text-slate-600 hover:text-slate-900" href="#features">Features</a>
+        <a class="text-slate-600 hover:text-slate-900" href="#pricing">Pricing</a>
+        <a class="text-slate-600 hover:text-slate-900" href="#docs">Docs</a>
+        <a class="px-4 py-2 rounded-full font-medium bg-cyan-600 text-white hover:bg-cyan-500 shadow-md" href="#cta">Get Started</a>
+      </nav>
+    </div>
+  </header>
 
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <h1 id="hero-title">Build modern interfaces faster</h1>
-          <p class="lead">Beautiful, responsive, and accessible components, ready to use in any project.</p>
-          <div class="cta-row">
-            <a class="btn primary" href="#features">Get Started</a>
-            <a class="btn outline" href="#learn">Learn More</a>
+  <main class="overflow-x-hidden">
+    <section class="bg-gradient-to-br from-cyan-400 via-indigo-400 to-violet-400 text-white">
+      <div class="max-w-6xl mx-auto px-6 py-20 lg:py-28">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="space-y-6">
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight drop-shadow-md">A modern landing page that converts.</h1>
+            <p class="text-lg sm:text-xl text-slate-100/90 max-w-2xl">Built with accessible, responsive components and smooth UX. Lightweight, fast and easy to customize with Tailwind CSS.</p>
+
+            <div class="flex gap-4 flex-wrap">
+              <a id="cta" class="inline-flex items-center gap-3 border-0 shadow-lg px-6 py-3 bg-slate-900 hover:bg-slate-800 rounded-full text-white font-semibold transition" href="#features">
+                Start free — no credit card
+                <svg class="w-4 h-4 opacity-80" viewBox="0 0 24 24" fill="none">
+                  <path d="M5 12h14m-5-5 5 5-5 5" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a class="inline-flex items-center gap-2 px-6 py-3 rounded-full text-slate-900 bg-white/90 hover:bg-white/100 font-medium shadow" href="#docs">Read the docs</a>
+            </div>
+
+            <div class="mt-6 text-sm text-white/90">Trusted by teams at companies of all sizes — simple, fast onboarding.</div>
+          </div>
+
+          <div class="relative">
+            <img alt="Showcase mock" src="/showcase.svg" class="shadow-2xl rounded-3xl border border-white/20 max-w-full w-[38rem] mx-auto" />
+            <div class="absolute -bottom-6 left-8 bg-white/90 rounded-full p-2 shadow-lg">
+              <div class="text-slate-900 text-sm leading-tight font-medium px-3 py-2">Ready to ship — pages in minutes</div>
+            </div>
           </div>
         </div>
-        <div class="hero-media" aria-hidden="true">
-          <div class="card mock-screen">
-            <div class="mock-top"></div>
-            <div class="mock-content"></div>
-          </div>
-        </div>
       </div>
     </section>
 
-    <section id="signup" class="signup" aria-labelledby="signup-heading">
-      <div class="container" style="display:flex;flex-direction:row;gap:1rem;align-items:center;justify-content:center">
-        <div style="max-width:560px;text-align:center">
-          <h3 id="signup-heading">Join the waitlist</h3>
-          <p class="subtitle">Sign up for early access and product updates.</p>
+    <section id="features" class="py-20">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-bold">Built for clarity and speed</h2>
+          <p class="text-slate-600 mt-3 mx-auto max-w-2xl">Everything you need — hero, features, and a strong call-to-action. Mobile-first design and a11y in mind.</p>
         </div>
-        <form id="signup-form" aria-labelledby="signup-heading" style="display:flex;gap:0.5rem;min-width:280px">
-          <label for="email" class="sr-only">Email</label>
-          <input id="email" type="email" name="email" placeholder="you@company.com" required aria-required="true" style="padding:0.75rem;border-radius:8px;border:1px solid rgba(255,255,255,0.08);background:transparent;color:var(--white);min-width:200px" />
-          <button class="btn primary" type="submit">Notify me</button>
-        </form>
-        <p id="signup-msg" aria-live="polite" style="margin-left:1rem;color:var(--muted)"></p>
-      </div>
-    </section>
 
-    <section id="features" class="features" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">Powerful features</h2>
-        <p class="subtitle">Everything you need to ship modern, responsive UI quickly.</p>
-        <div class="cards">
-          <article class="feature" tabindex="0">
-            <div class="icon" aria-hidden="true">⚡</div>
-            <h3>Fast performance</h3>
-            <p>Optimized for speed and reliability with minimal footprint.</p>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8" role="list">
+          <article role="listitem" class="bg-white rounded-2xl p-6 shadow hover:shadow-lg transition">
+            <h3 class="font-semibold text-lg">Fast Setup</h3>
+            <p class="mt-3 text-sm text-slate-600">Get a working landing page in minutes with zero build step — Tailwind CDN and minimal markup.</p>
+            <div class="mt-4 text-cyan-600 font-semibold">Begin in minutes →</div>
           </article>
 
-          <article class="feature" tabindex="0">
-            <div class="icon" aria-hidden="true">🔒</div>
-            <h3>Secure by default</h3>
-            <p>Security best-practices are baked in to help protect your users.</p>
+          <article role="listitem" class="bg-white rounded-2xl p-6 shadow hover:shadow-lg transition">
+            <h3 class="font-semibold text-lg">Accessible</h3>
+            <p class="mt-3 text-sm text-slate-600">Built with semantic markup, clear contrast and keyboard-friendly UI for better inclusiveness.</p>
+            <div class="mt-4 text-cyan-600 font-semibold">A11y first →</div>
           </article>
 
-          <article class="feature" tabindex="0">
-            <div class="icon" aria-hidden="true">🎨</div>
-            <h3>Beautiful design</h3>
-            <p>Polished look & consistent spacing that scales across devices.</p>
+          <article role="listitem" class="bg-white rounded-2xl p-6 shadow hover:shadow-lg transition">
+            <h3 class="font-semibold text-lg">Responsive</h3>
+            <p class="mt-3 text-sm text-slate-600">Nice on mobile, tablet, and desktop — with fluid layout and measured spacing.</p>
+            <div class="mt-4 text-cyan-600 font-semibold">Works everywhere →</div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="cta-band" aria-label="call to action">
-      <div class="container cta-band-inner">
-        <h2>Ready to start?</h2>
-        <a class="btn primary large" href="#signup">Start free</a>
+    <section id="cta-block" class="bg-white border-t border-slate-100 py-12">
+      <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex-1 min-w-0">
+          <h3 class="text-2xl sm:text-3xl font-bold leading-tight">Start building your site today</h3>
+          <p class="text-slate-600 mt-2">Fast, accessible templates so you can focus on your product. No vendor lock-in.</p>
+        </div>
+        <div class="flex gap-4 items-center">
+          <a class="inline-flex items-center gap-2 px-5 py-3 rounded-full font-semibold bg-cyan-600 hover:bg-cyan-500 text-white shadow" href="#">Create a free page</a>
+          <a class="text-slate-600 hover:text-slate-900" href="#docs">Read the docs</a>
+        </div>
       </div>
     </section>
 
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <p>&copy; 2025 Brand. Built with ❤️.</p>
-        <nav class="footer-nav">
-          <a href="#privacy">Privacy</a>
-          <a href="#terms">Terms</a>
+    <footer class="bg-slate-50 py-10 border-t border-slate-100 mt-12">
+      <div class="max-w-6xl mx-auto px-6 flex items-center justify-between gap-6">
+        <div class="text-sm text-slate-600">© 2025 ClearLanding — Simple static sites</div>
+        <nav class="text-sm text-slate-500">
+          <a class="px-3" href="#">Privacy</a>
+          <a class="px-3" href="#">Terms</a>
+          <a class="px-3" href="#">Contact</a>
         </nav>
       </div>
     </footer>
+
   </main>
+  <script src="/script.js"></script>
 </body>
 </html>
