@@ -1,101 +1,82 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Modern Landing Page</title>
-  <link rel="stylesheet" href="styles.css" />
-  <script defer src="scripts.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modern Landing — Product</title>
+  <meta name="description" content="A modern, responsive, accessible landing page with a hero, three features and a call-to-action.">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <main id="main" class="page-root">
-    <header class="site-header">
-      <div class="container">
-        <a href="#" class="brand">Brand<span class="dot">.</span></a>
-        <nav class="nav" aria-label="Main navigation">
-          <a href="#features" aria-current="page">Features</a>
-          <a href="#pricing">Pricing</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </div>
-    </header>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">Product</div>
+      <nav class="nav" aria-label="Main Navigation">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact" class="cta small">Get Started</a>
+      </nav>
+    </div>
+  </header>
 
-    <section class="hero" aria-labelledby="hero-title">
+  <main id="main">
+    <section class="hero">
       <div class="container hero-inner">
         <div class="hero-copy">
-          <h1 id="hero-title">Build modern interfaces faster</h1>
-          <p class="lead">Beautiful, responsive, and accessible components, ready to use in any project.</p>
-          <div class="cta-row">
-            <a class="btn primary" href="#features">Get Started</a>
-            <a class="btn outline" href="#learn">Learn More</a>
-          </div>
+          <h1>Build better products faster</h1>
+          <p class="lead">A modern landing page template with an elegant hero, feature cards, and an accessible call-to-action button.</p>
+          <p class="hero-actions">
+            <a class="cta" href="#contact">Start for free</a>
+            <a class="outline" href="#features">Learn more</a>
+          </p>
         </div>
-        <div class="hero-media" aria-hidden="true">
-          <div class="card mock-screen">
-            <div class="mock-top"></div>
-            <div class="mock-content"></div>
-          </div>
+        <div class="hero-visual" aria-hidden="true">
+          <img src="images/hero-graphic.svg" alt="Stylized product illustration">
         </div>
       </div>
     </section>
 
-    <section id="signup" class="signup" aria-labelledby="signup-heading">
-      <div class="container" style="display:flex;flex-direction:row;gap:1rem;align-items:center;justify-content:center">
-        <div style="max-width:560px;text-align:center">
-          <h3 id="signup-heading">Join the waitlist</h3>
-          <p class="subtitle">Sign up for early access and product updates.</p>
-        </div>
-        <form id="signup-form" aria-labelledby="signup-heading" style="display:flex;gap:0.5rem;min-width:280px">
-          <label for="email" class="sr-only">Email</label>
-          <input id="email" type="email" name="email" placeholder="you@company.com" required aria-required="true" style="padding:0.75rem;border-radius:8px;border:1px solid rgba(255,255,255,0.08);background:transparent;color:var(--white);min-width:200px" />
-          <button class="btn primary" type="submit">Notify me</button>
-        </form>
-        <p id="signup-msg" aria-live="polite" style="margin-left:1rem;color:var(--muted)"></p>
-      </div>
-    </section>
-
-    <section id="features" class="features" aria-labelledby="features-heading">
+    <section id="features" class="features">
       <div class="container">
-        <h2 id="features-heading">Powerful features</h2>
-        <p class="subtitle">Everything you need to ship modern, responsive UI quickly.</p>
-        <div class="cards">
-          <article class="feature" tabindex="0">
-            <div class="icon" aria-hidden="true">⚡</div>
-            <h3>Fast performance</h3>
-            <p>Optimized for speed and reliability with minimal footprint.</p>
+        <h2 class="section-title">Features</h2>
+        <p class="section-lead">Powerful components to help you ship quickly.</p>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Fast Setup</h3>
+            <p>Get running with a minimal setup that scales with your needs.</p>
           </article>
-
-          <article class="feature" tabindex="0">
-            <div class="icon" aria-hidden="true">🔒</div>
-            <h3>Secure by default</h3>
-            <p>Security best-practices are baked in to help protect your users.</p>
+          <article class="feature-card">
+            <h3>Accessible</h3>
+            <p>Built using semantic HTML and accessible practices by default.</p>
           </article>
-
-          <article class="feature" tabindex="0">
-            <div class="icon" aria-hidden="true">🎨</div>
-            <h3>Beautiful design</h3>
-            <p>Polished look & consistent spacing that scales across devices.</p>
+          <article class="feature-card">
+            <h3>Responsive</h3>
+            <p>Optimized layout and interactions for all device sizes.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="cta-band" aria-label="call to action">
-      <div class="container cta-band-inner">
-        <h2>Ready to start?</h2>
-        <a class="btn primary large" href="#signup">Start free</a>
+    <section id="contact" class="cta-section">
+      <div class="container">
+        <h3>Ready to try?</h3>
+        <p>Start your free trial, or speak to our sales team — no credit card required.</p>
+        <form class="cta-form" onsubmit="handleCTASubmit(event)">
+          <label for="email" class="sr-only">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <button type="submit" class="cta">Get started</button>
+        </form>
       </div>
     </section>
-
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <p>&copy; 2025 Brand. Built with ❤️.</p>
-        <nav class="footer-nav">
-          <a href="#privacy">Privacy</a>
-          <a href="#terms">Terms</a>
-        </nav>
-      </div>
-    </footer>
   </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2025</span> Product — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
 </body>
 </html>
